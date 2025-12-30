@@ -1,18 +1,68 @@
-# React + Vite
+# 📍 Localizador de CEP - React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um projeto moderno desenvolvido em React para consulta de endereços utilizando a API **ViaCEP**. O sistema realiza a busca, valida os dados e redireciona o usuário para um formulário de cadastro pré-preenchido.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 🚀 Tecnologias Utilizadas
 
-Note: This will impact Vite dev & build performances.
+* **React JS** (Biblioteca principal)
+* **Vite** (Build tool ultra-rápida)
+* **Tailwind CSS v4** (Estilização baseada em utilitários)
+* **React Router Dom** (Navegação entre páginas)
+* **ViaCEP API** (Serviço de busca de endereços)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Funcionalidades
+
+- [x] Busca de endereço em tempo real via CEP.
+- [x] Validação de campos (obrigatórios e somente leitura).
+- [x] Navegação entre telas (Busca -> Cadastro).
+- [x] Persistência de dados entre rotas usando `location state`.
+- [x] Interface Dark Mode moderna com Tailwind.
+
+---
+
+## 📦 Como rodar o projeto
+
+1.  **Clone o repositório:**
+    ```bash
+    git clone [https://github.com/seu-usuario/nome-do-projeto.git](https://github.com/seu-usuario/nome-do-projeto.git)
+    ```
+
+2.  **Entre na pasta:**
+    ```bash
+    cd nome-do-projeto
+    ```
+
+3.  **Instale as dependências:**
+    ```bash
+    npm install
+    ```
+
+4.  **Inicie o servidor de desenvolvimento:**
+    ```bash
+    npm run dev
+    ```
+
+5.  **Acesse no navegador:**
+    `http://localhost:5173`
+
+---
+
+## 📖 Aprendizados
+
+Durante este projeto, pratiquei conceitos fundamentais de React como:
+- **Hooks:** `useState`, `useNavigate` e `useLocation`.
+- **Navegação:** Configuração de rotas aninhadas e layouts.
+- **Requisições:** Consumo de APIs externas com `fetch` (Async/Await).
+- **CSS:** Configuração do novo Tailwind CSS v4 como plugin do Vite.
+
+---
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT.
