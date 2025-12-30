@@ -22,7 +22,7 @@ Um projeto moderno desenvolvido em React para consulta de endereços utilizando 
 - [x] Validação de campos (obrigatórios e somente leitura).
 - [x] Navegação entre telas (Busca -> Cadastro).
 - [x] Persistência de dados entre rotas usando `location state`.
-- [x] Interface Dark Mode moderna com Tailwind.
+- [x] Interface NEON moderna com Tailwind.
 
 ---
 
